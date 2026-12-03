@@ -1,0 +1,881 @@
+﻿11 planilhas encontradas (nomes curtos dos ensaios):
+
+ - CP 01 - GC 85
+ - CP 01 - GC 85% - REV
+ - CP 01 - GC 95
+ - CP 02 - GC 85%
+ - CP 02 - GC 95%
+ - CP 05 - GC 85%
+ - CP 05 - GC 85% - REV
+ - CP 05 - GC 95%
+ - CP 05 - GC 95% - REV
+ - CP 06 - GC 85%
+ - CP 06 - GC 95%
+Arquivo: CP 01 - GC 85
+
+Aba 'CP1Dados ': 57 linhas x 35 colunas
+Aba 'CP1Consol': 120 linhas x 35 colunas
+Aba 'CP1Cisalham': 14 linhas x 34 colunas
+Aba 'CP1DataCons': 2403 linhas x 10 colunas
+Aba 'CP1DataCis': 7264 linhas x 15 colunas
+
+Primeiras linhas:
+                  0          1                        2                   3                             4                     5                               6                          7                        8                 9   \
+0  Horizontal cycles  Tempo (s)  Axial Displacement (mm)  Vertical Load (kN)  Horizontal Displacement (mm)  Horizontal Load (kN)  Tempo desde o Início do ensaio  Deformação Cisalhante (%)  Tensão Cisalhante (kPa)  Deformação Axial   
+1                  0  13766.053                  3.85005            3.790324                      -0.00455               0.00213                               0                          0                        0                 0   
+2                  0  13767.052                  3.85005            3.790611                      -0.00455              0.002245                           0.999                          0                 0.559087                 0   
+3                  0   13767.25                   3.8499            3.790755                      -0.00455              0.002015                           1.197                          0                 0.501808         -0.000009   
+4                  0  13767.449                 3.849725            3.790899                       -0.0039               0.00092                           1.396                    0.00402                 0.229114          -0.00002   
+5                  0   13767.65                 3.850225            3.789892                      -0.00455              0.000865                           1.597                          0                 0.215417          0.000011   
+6                  0   13767.85                  3.84955             3.79068                       -0.0042               0.00167                           1.797                   0.002165                 0.415891         -0.000031   
+7                  0   13768.05                  3.85005            3.791469                      -0.00455               0.00305                           1.997                          0                 0.759561                 0   
+
+                           10                             11                12  13                                14  
+0  Poropressão Induzida (kPa)  Tensão Vertical Efetiva (kPa)  Número de Ciclos NaN  Altura no início do cisalhamento  
+1                         NaN                     925.673117                 0 NaN                          16.16995  
+2                   -0.070311                     925.743428          0.007812 NaN                               NaN  
+3                   -0.105479                     925.778596          0.015625 NaN                   Área da amostra  
+4                   -0.140622                     925.813739          0.023438 NaN                               NaN  
+5                    0.105503                     925.567614           0.03125 NaN                               NaN  
+6                   -0.087113                     925.760231          0.039062 NaN                         4015.4766  
+7                   -0.279779                     925.952896          0.046875 NaN                               NaN  
+
+Últimas linhas:
+       0          1         2         3        4         5         6          7          8         9           10          11          12  13   14
+7261  118  14977.052    4.0942  0.380633   3.3744  0.248105  1210.999  20.896478  61.787184  0.015099  832.714887    92.95823  119.866667 NaN  NaN
+7262  118   14977.25  4.079475  0.430469  4.48855  0.276095  1211.197  27.786728  68.757716  0.014188   820.54397  105.129147  119.883333 NaN  NaN
+7263  118  14977.449  4.072275  0.486402   5.4858  0.306965  1211.396  33.954033  76.445471  0.013743  806.883986  118.789131       119.9 NaN  NaN
+
+Altura no início do cisalhamento (mm): 16.16995
+Área da amostra (mm2): 4015.4766
+
+Tabela arrumada: 7263 linhas x 13 colunas
+
+0
+Horizontal cycles                   int64
+Tempo (s)                         float64
+Axial Displacement (mm)           float64
+Vertical Load (kN)                float64
+Horizontal Displacement (mm)      float64
+Horizontal Load (kN)              float64
+Tempo desde o Início do ensaio    float64
+Deformação Cisalhante (%)         float64
+Tensão Cisalhante (kPa)           float64
+Deformação Axial                  float64
+Poropressão Induzida (kPa)        float64
+Tensão Vertical Efetiva (kPa)     float64
+Número de Ciclos                  float64
+dtype: object
+
+0  Horizontal cycles  Tempo (s)  Axial Displacement (mm)  Vertical Load (kN)  Horizontal Displacement (mm)  Horizontal Load (kN)  Tempo desde o Início do ensaio  Deformação Cisalhante (%)  Tensão Cisalhante (kPa)  Deformação Axial  \
+0                  0  13766.053                  3.85005            3.790324                      -0.00455              0.002130                           0.000                        0.0                 0.000000          0.000000   
+1                  0  13767.052                  3.85005            3.790611                      -0.00455              0.002245                           0.999                        0.0                 0.559087          0.000000   
+2                  0  13767.250                  3.84990            3.790755                      -0.00455              0.002015                           1.197                        0.0                 0.501808         -0.000009   
+
+0  Poropressão Induzida (kPa)  Tensão Vertical Efetiva (kPa)  Número de Ciclos  
+0                         NaN                     925.673117          0.000000  
+1                   -0.070311                     925.743428          0.007812  
+2                   -0.105479                     925.778596          0.015625  
+Resumo dos 11 ensaios lidos (altura e área da amostra):
+
+              ensaio  linhas  colunas  colunas ignoradas  altura (mm)  área (mm2)
+       CP 01 - GC 85    7263       13                  2    16.169950   4015.4766
+CP 01 - GC 85% - REV    7083       13                  2    15.629900   4015.4302
+       CP 01 - GC 95    7241       13                  2    16.662675   4015.8198
+      CP 02 - GC 85%     821       13                  2    15.280600   4015.9092
+      CP 02 - GC 95%     820       13                  2     1.690057   4016.1058
+      CP 05 - GC 85%    2542       13                  2    15.021675   4016.5384
+CP 05 - GC 85% - REV    1739       13                  2    15.673275   1963.5727
+      CP 05 - GC 95%    1916       13                  2    16.477825   4015.6482
+CP 05 - GC 95% - REV    2842       13                  2    17.002028   1963.9927
+      CP 06 - GC 85%     294       13                 15    15.625325   4015.3015
+      CP 06 - GC 95%     356       13                 15    16.244975   4015.6482
+
+Interpretação: 11 ensaios lidos. Altura muito menor que a dos demais em: ['CP 02 - GC 95%']; área menor que a dos demais em: ['CP 05 - GC 85% - REV', 'CP 05 - GC 95% - REV'].
+Altura gravada e altura corrigida (mm):
+
+              ensaio  altura (mm)  altura corrigida (mm)
+       CP 01 - GC 85    16.169950              16.169950
+CP 01 - GC 85% - REV    15.629900              15.629900
+       CP 01 - GC 95    16.662675              16.662675
+      CP 02 - GC 85%    15.280600              15.280600
+      CP 02 - GC 95%     1.690057              16.900570
+      CP 05 - GC 85%    15.021675              15.021675
+CP 05 - GC 85% - REV    15.673275              15.673275
+      CP 05 - GC 95%    16.477825              16.477825
+CP 05 - GC 95% - REV    17.002028              17.002028
+      CP 06 - GC 85%    15.625325              15.625325
+      CP 06 - GC 95%    16.244975              16.244975
+
+Área anotada x área implícita (mm2), carga vertical e tensão vertical efetiva iniciais:
+
+              ensaio  área (mm2)  área implícita (mm2)  carga vertical inicial (kN)  tensão vertical efetiva inicial (kPa)
+       CP 01 - GC 85      4015.5                4015.5                          3.8                                  925.7
+CP 01 - GC 85% - REV      4015.4                4015.4                          4.0                                  971.1
+       CP 01 - GC 95      4015.8                4015.8                          4.0                                  974.3
+      CP 02 - GC 85%      4015.9                4015.9                          3.9                                  953.4
+      CP 02 - GC 95%      4016.1                4016.1                          4.0                                  974.7
+      CP 05 - GC 85%      4016.5                4016.5                          3.9                                  945.6
+CP 05 - GC 85% - REV      1963.6                1963.6                          1.9                                  963.2
+      CP 05 - GC 95%      4015.6                4015.6                          3.8                                  929.1
+CP 05 - GC 95% - REV      1964.0                1964.0                          2.0                                 1000.8
+      CP 06 - GC 85%      4015.3                4015.3                          3.9                                  962.3
+      CP 06 - GC 95%      4015.6                4015.6                          3.8                                  939.9
+
+Diâmetro equivalente da amostra (cm): [5.0, 7.15]
+
+Interpretação: a área implícita difere da anotada em no máximo 0.000%; as áreas anotadas são consistentes com as medidas.
+a) Valores ausentes (só as colunas com algum ausente):
+
+0                     Poropressão Induzida (kPa)
+CP 01 - GC 85                                  1
+CP 01 - GC 85% - REV                           1
+CP 01 - GC 95                                  1
+CP 02 - GC 85%                                 1
+CP 02 - GC 95%                                 1
+CP 05 - GC 85%                                 1
+CP 05 - GC 85% - REV                           1
+CP 05 - GC 95%                                 1
+CP 05 - GC 95% - REV                           1
+CP 06 - GC 85%                                 1
+CP 06 - GC 95%                                 1
+
+b) e c) Duplicadas:
+
+                      linhas  linhas totalmente iguais  tempo (s) repetido
+CP 01 - GC 85           7263                         0                   0
+CP 01 - GC 85% - REV    7083                         0                   0
+CP 01 - GC 95           7241                         0                   0
+CP 02 - GC 85%           821                         0                   0
+CP 02 - GC 95%           820                         0                   0
+CP 05 - GC 85%          2542                         0                   0
+CP 05 - GC 85% - REV    1739                         0                   0
+CP 05 - GC 95%          1916                         0                   0
+CP 05 - GC 95% - REV    2842                         0                   0
+CP 06 - GC 85%           294                         0                   0
+CP 06 - GC 95%           356                         0                   0
+
+d) Linhas duplicadas em todas as abas dos 11 arquivos: 0
+
+e) Linhas quase repetidas (separadas da anterior por menos de 0,05 s), mantidas:
+
+                      linhas  linhas quase repetidas  % das linhas  com medidas iguais às da anterior
+CP 01 - GC 85           7263                    1209          16.6                                 11
+CP 01 - GC 85% - REV    7083                    1177          16.6                                  9
+CP 01 - GC 95           7241                    1206          16.7                                  9
+CP 02 - GC 85%           821                     135          16.4                                  2
+CP 02 - GC 95%           820                     135          16.5                                  0
+CP 05 - GC 85%          2542                     422          16.6                                  3
+CP 05 - GC 85% - REV    1739                     289          16.6                                  3
+CP 05 - GC 95%          1916                     319          16.6                                  1
+CP 05 - GC 95% - REV    2842                     471          16.6                                 13
+CP 06 - GC 85%           294                      48          16.3                                  0
+CP 06 - GC 95%           356                      59          16.6                                  0
+
+Interpretação: 11 valores ausentes no total (coluna: Poropressão Induzida (kPa)) e 0 registros duplicados em todo o conjunto. As linhas quase repetidas (16 a 17% das linhas) são mantidas: não são duplicatas exatas e não afetam N, que é contado pelo tempo.
+Valores ausentes por ensaio, antes e depois do preenchimento:
+
+CP 01 - GC 85          ausentes antes: 1 | depois: 0
+CP 01 - GC 85% - REV   ausentes antes: 1 | depois: 0
+CP 01 - GC 95          ausentes antes: 1 | depois: 0
+CP 02 - GC 85%         ausentes antes: 1 | depois: 0
+CP 02 - GC 95%         ausentes antes: 1 | depois: 0
+CP 05 - GC 85%         ausentes antes: 1 | depois: 0
+CP 05 - GC 85% - REV   ausentes antes: 1 | depois: 0
+CP 05 - GC 95%         ausentes antes: 1 | depois: 0
+CP 05 - GC 95% - REV   ausentes antes: 1 | depois: 0
+CP 06 - GC 85%         ausentes antes: 1 | depois: 0
+CP 06 - GC 95%         ausentes antes: 1 | depois: 0
+
+Interpretação: 0 valores ausentes restantes nos 11 ensaios.
+Fator de correção (altura errada / altura certa): 0.1000
+Deformação Cisalhante (%): valor máximo em módulo 842.9 -> 84.29
+Deformação Axial: valor máximo em módulo 0.2243 -> 0.02243
+Altura implícita após a correção: 16.71 mm (altura corrigida: 16.90 mm)
+
+Interpretação: a altura implícita difere da corrigida em 1.2%, o que confirma que a escala das deformações foi restaurada.
+Conferência final das tabelas dos 11 ensaios:
+
+              ensaio  colunas iguais  só números  ausentes  duplicadas  tempo crescente  ciclo horizontal máx. (contador do lab.)  número de ciclos máx. (contador do lab.)
+       CP 01 - GC 85            True        True         0           0             True                                       118                                     119.9
+CP 01 - GC 85% - REV            True        True         0           0             True                                       117                                     116.9
+       CP 01 - GC 95            True        True         0           0             True                                       119                                     119.5
+      CP 02 - GC 85%            True        True         0           0             True                                        12                                      12.0
+      CP 02 - GC 95%            True        True         0           0             True                                        12                                      12.0
+      CP 05 - GC 85%            True        True         0           0             True                                        41                                      41.0
+CP 05 - GC 85% - REV            True        True         0           0             True                                        27                                      27.6
+      CP 05 - GC 95%            True        True         0           0             True                                        30                                      30.5
+CP 05 - GC 95% - REV            True        True         0           0             True                                        46                                      46.0
+      CP 06 - GC 85%            True        True         0           0             True                                         3                                       3.0
+      CP 06 - GC 95%            True        True         0           0             True                                         4                                       4.0
+
+Interpretação: todas as verificações passam nos 11 ensaios; os dados estão prontos para a análise.
+Resumo estatístico da tensão cisalhante (CP 01 - GC 85):
+
+count    7263.00
+mean        1.95
+std        69.48
+min      -140.65
+25%       -69.87
+50%         4.68
+75%        73.36
+max       101.15
+Name: Tensão Cisalhante (kPa), dtype: float64
+
+Q1 = -69.9 | Q3 = 73.4 | amplitude interquartil = 143.2
+Limites dos bigodes: -284.7 a 288.2
+Pontos fora dos limites: 0 de 7263
+
+Interpretação: os valores vão de -140.6 a 101.2 kPa, com média perto de zero (1.9 kPa): a carga oscila entre positivo e negativo. Nenhum candidato a outlier; os limites ficam bem além dos dados. Para uma variável que oscila por construção, a regra é pouco sensível.
+
+Poropressão Induzida (kPa)
+  Q1 = 399.75 | Q3 = 582.94 | limites dos bigodes: 124.96 a 857.73
+  Mínimo = -1.26 | máximo = 901.46
+  Pontos fora dos limites: 129 de 7263
+  Aparecem entre os ciclos 0.0 e 119.8 (contador do laboratório)
+
+Deformação Cisalhante (%)
+  Q1 = -1.65 | Q3 = 1.82 | limites dos bigodes: -6.86 a 7.02
+  Mínimo = -29.20 | máximo = 33.95
+  Pontos fora dos limites: 173 de 7263
+  Aparecem entre os ciclos 116.4 e 119.9 (contador do laboratório)
+
+Interpretação: na deformação cisalhante, 173 candidatos entre os ciclos 116.4 e 119.9 (só no trecho final do ensaio, que termina no ciclo 119.9, pelo contador do laboratório). Na poropressão, 129 candidatos entre os ciclos 0.0 e 119.8 (nas pontas: início e fim do ensaio).
+Candidatos a outlier (regra de Tukey) por ensaio e variável; 'máx. abs.' = maior valor em módulo:
+
+              ensaio  linhas  poro: fora  poro: % do ensaio  poro: máx. abs. poro: ciclos (contador do lab.)  gama: fora  gama: % do ensaio  gama: máx. abs. gama: ciclos (contador do lab.)  tau: fora  tau: % do ensaio  tau: máx. abs. tau: ciclos (contador do lab.)
+       CP 01 - GC 85    7263         129                1.8            901.5                     0.0 a 119.8         173                2.4             34.0                   116.4 a 119.9          0               0.0           140.6                              -
+CP 01 - GC 85% - REV    7083          77                1.1            947.1                       0.0 a 0.6         243                3.4             64.5                   111.9 a 116.9          0               0.0           103.8                              -
+       CP 01 - GC 95    7241         111                1.5            960.6                     0.0 a 119.3         228                3.1             86.5                   114.4 a 119.5          0               0.0           104.2                              -
+      CP 02 - GC 85%     821           0                0.0            924.3                               -         116               14.1             97.1                      9.9 a 12.0          0               0.0           160.2                              -
+      CP 02 - GC 95%     820           0                0.0            933.6                               -          85               10.4             84.3                     10.0 a 12.0          0               0.0           162.7                              -
+      CP 05 - GC 85%    2542           0                0.0            911.1                               -         201                7.9             62.8                     36.9 a 41.0          0               0.0           137.9                              -
+CP 05 - GC 85% - REV    1739           0                0.0            935.4                               -         156                9.0             94.9                     24.4 a 27.6          0               0.0           131.6                              -
+      CP 05 - GC 95%    1916          84                4.4            907.3                       0.0 a 0.6         202               10.5             89.0                     26.4 a 30.5          0               0.0           126.2                              -
+CP 05 - GC 95% - REV    2842          17                0.6           1054.6                     44.7 a 45.8         144                5.1             73.7                     42.9 a 46.0          0               0.0           125.5                              -
+      CP 06 - GC 85%     294           0                0.0            909.8                               -          53               18.0             67.9                       1.9 a 3.0          0               0.0           178.2                              -
+      CP 06 - GC 95%     356           0                0.0            896.4                               -          78               21.9             85.7                       2.4 a 4.0          0               0.0           185.4                              -
+
+Interpretação: a deformação cisalhante tem candidatos em 11 dos 11 ensaios, 96% deles nos 20% finais do ensaio; a tensão cisalhante, em 0.
+
+Maior |gama| até 80% do ensaio e depois (contador do laboratório):
+
+              ensaio  |gama| máx. até 80% do ensaio (%)  |gama| máx. depois de 80% (%)
+       CP 01 - GC 85                                2.7                           34.0
+CP 01 - GC 85% - REV                                3.0                           64.5
+       CP 01 - GC 95                                2.4                           86.5
+      CP 02 - GC 85%                               10.7                           97.1
+      CP 02 - GC 95%                                7.6                           84.3
+      CP 05 - GC 85%                                5.1                           62.8
+CP 05 - GC 85% - REV                                3.0                           94.9
+      CP 05 - GC 95%                                5.3                           89.0
+CP 05 - GC 95% - REV                                2.3                           73.7
+      CP 06 - GC 85%                               18.9                           67.9
+      CP 06 - GC 95%                               61.6                           85.7
+
+Interpretação: até 80% do ensaio o maior |gama| vai de 2.3% a 61.6%; depois chega a 34% a 97%: a deformação dispara no trecho final. Deformam muito antes de 80% do ensaio (|gama| > 15%): ['CP 06 - GC 85%', 'CP 06 - GC 95%'].
+Contagem de ciclos por ensaio: contador do laboratório x contagem pelo tempo
+
+              ensaio  1º pico de tensão (s)  período medido (s)  N final, contador do laboratório  N final, pelo tempo
+       CP 01 - GC 85                   12.0                10.0                            119.90               120.19
+CP 01 - GC 85% - REV                   12.2                10.0                            116.90               117.21
+       CP 01 - GC 95                   12.2                10.0                            119.53               119.79
+      CP 02 - GC 85%                   17.0                10.0                             12.03                12.33
+      CP 02 - GC 95%                   17.0                10.0                             12.03                12.31
+      CP 05 - GC 85%                   14.6                10.0                             40.98                41.25
+CP 05 - GC 85% - REV                   14.6                10.0                             27.60                27.85
+      CP 05 - GC 95%                   14.6                10.0                             30.55                30.79
+CP 05 - GC 95% - REV                   14.6                10.0                             45.98                46.27
+      CP 06 - GC 85%                   19.6                10.0                              3.02                 3.27
+      CP 06 - GC 95%                   17.2                10.0                              4.05                 4.53
+
+Interpretação: o período medido entre picos é de 10.0 s em todos os ensaios (confirma T = 10 s). Ao fim do ensaio, o contador do laboratório subestima o número de ciclos em 0.24 a 0.48 ciclo.
+Ciclo de ruptura N por critério (NaN = o critério nunca é atingido):
+
+              ensaio  ru máximo  N (ru >= 0,95) - principal  N (gDA >= 7,5%) - sensibilidade  razão gDA / ru
+       CP 01 - GC 85       0.97                      118.53                           113.27            0.96
+CP 01 - GC 85% - REV       0.98                      114.53                           108.25            0.95
+       CP 01 - GC 95       0.99                      117.03                           112.25            0.96
+      CP 02 - GC 85%       0.97                       11.03                             5.77            0.52
+      CP 02 - GC 95%       0.96                       12.03                             6.77            0.56
+      CP 05 - GC 85%       0.96                       39.55                            32.25            0.82
+CP 05 - GC 85% - REV       0.97                       27.05                            23.77            0.88
+      CP 05 - GC 95%       0.98                       28.51                            21.75            0.76
+CP 05 - GC 95% - REV       1.05                       44.53                            42.27            0.95
+      CP 06 - GC 85%       0.94                         NaN                             0.41             NaN
+      CP 06 - GC 95%       0.95                        4.27                             0.25            0.06
+
+Interpretação: a razão N(gDA) / N(ru) vai de 0.06 a 0.96 (menor que 1: o critério gDA indica a ruptura antes do ru). Ensaios que nunca atingem ru >= 0,95: ['CP 06 - GC 85%'].
+
+ru > 1 em CP 05 - GC 95% - REV: 15 pontos, entre N = 45.03 e 46.09; a ruptura (ru >= 0.95) ocorre em N = 44.53.
+Interpretação: os pontos com ru > 1 vêm depois da ruptura; não entram no cálculo de N nem de CSR.
+
+Amplitude de base de gama nos ciclos 2 a 5, antes da ruptura por gDA:
+
+                      amplitude de base de gama (+-%)  meio-ciclos usados
+CP 01 - GC 85                                    1.81                   6
+CP 01 - GC 85% - REV                             2.05                   6
+CP 01 - GC 95                                    1.98                   6
+CP 02 - GC 85%                                   3.42                   6
+CP 02 - GC 95%                                   3.22                   6
+CP 05 - GC 85%                                   2.67                   6
+CP 05 - GC 85% - REV                             1.69                   6
+CP 05 - GC 95%                                   2.42                   6
+CP 05 - GC 95% - REV                             1.47                   6
+CP 06 - GC 85%                                    NaN                   0
+CP 06 - GC 95%                                    NaN                   0
+
+Interpretação: a amplitude de base de gama vai de +-1.5% a +-3.4%. O limiar de gDA (7.5%) equivale a +-3.75%, acima dessa faixa; a margem é menor no CP 02 - GC 85% (+-3.4%). Sem ciclos 2 a 5 antes da ruptura por gDA: ['CP 06 - GC 85%', 'CP 06 - GC 95%'].
+
+Robustez do N de ruptura sem as linhas quase repetidas (Seção 5), critério ru: diferença máxima de 0.00 ciclo entre os ensaios.
+
+Sensibilidade ao limite de ru: com 0.90 em vez de 0.95, o N varia de -35% (CP 06 - GC 95%) a -2% (CP 01 - GC 95).
+Interpretação: o limite de ru não é neutro (o N muda mais nos ensaios curtos); por isso ele é uma decisão registrada, justificada acima, e o critério gDA acompanha como sensibilidade.
+
+CSR medido - ru >= 0,95 (principal)
+              ensaio      N   CSR  no ajuste
+       CP 01 - GC 85 118.53 0.105       True
+CP 01 - GC 85% - REV 114.53 0.101       True
+       CP 01 - GC 95 117.03 0.102       True
+      CP 02 - GC 85%  11.03 0.156       True
+      CP 02 - GC 95%  12.03 0.153       True
+      CP 05 - GC 85%  39.55 0.131       True
+CP 05 - GC 85% - REV  27.05 0.129       True
+      CP 05 - GC 95%  28.51 0.132       True
+CP 05 - GC 95% - REV  44.53 0.124       True
+      CP 06 - GC 85%    NaN   NaN      False
+      CP 06 - GC 95%   4.27 0.175      False
+
+CSR medido - gDA >= 7,5% (sensibilidade)
+              ensaio      N   CSR  no ajuste
+       CP 01 - GC 85 113.27 0.105       True
+CP 01 - GC 85% - REV 108.25 0.101       True
+       CP 01 - GC 95 112.25 0.102       True
+      CP 02 - GC 85%   5.77 0.156       True
+      CP 02 - GC 95%   6.77 0.153       True
+      CP 05 - GC 85%  32.25 0.131       True
+CP 05 - GC 85% - REV  23.77 0.129       True
+      CP 05 - GC 95%  21.75 0.131       True
+CP 05 - GC 95% - REV  42.27 0.124       True
+      CP 06 - GC 85%   0.41   NaN      False
+      CP 06 - GC 95%   0.25   NaN      False
+Índice de vazios após a consolidação: e_c (a) = principal, e_c (b) = comparação; Dr a partir do e_c (a):
+
+                      GC (%)     e0  H0 (mm)  recalque (a) (mm)  recalque (b) (mm)  e_c (a)  e_c (b)  e_c (b) - (a)  Dr (%)
+ensaio                                                                                                                     
+CP 01 - GC 85         85.065  1.393    20.02              3.689              3.850    0.952    0.933         -0.019  42.882
+CP 01 - GC 85% - REV  85.064  1.393    20.02              4.231              4.388    0.887    0.869         -0.019  54.095
+CP 01 - GC 95         95.089  1.141    20.02              3.313              3.356    0.787    0.782         -0.005  71.534
+CP 02 - GC 85%        85.109  1.392    20.02              4.560              4.741    0.847    0.825         -0.022  61.060
+CP 02 - GC 95%        95.068  1.141    20.02              3.119              3.190    0.808    0.800         -0.007  67.885
+CP 05 - GC 85%        85.013  1.395    20.02              4.891              5.717    0.810    0.711         -0.099  67.558
+CP 05 - GC 85% - REV  85.133  1.391    20.00              4.327              4.627    0.874    0.838         -0.036  56.427
+CP 05 - GC 95%        94.953  1.144    20.02              3.247              3.542    0.796    0.765         -0.032  69.871
+CP 05 - GC 95% - REV  95.137  1.140    20.00              2.998              2.998    0.819    0.819         -0.000  65.923
+CP 06 - GC 85%        84.941  1.397    20.02              4.319              4.394    0.879    0.871         -0.009  55.453
+CP 06 - GC 95%        94.943  1.144    20.02              4.128              4.285    0.702    0.685         -0.017  86.154
+
+Maior diferença em e_c entre (b) e (a): 0.099 (CP 05 - GC 85%)
+
+Interpretação: e_c (a) vai de 0.81 a 0.95 no GC 85% e de 0.70 a 0.82 no GC 95%; as faixas se sobrepõem, ou seja, o GC nominal e o e_c carregam informações diferentes.
+
+Altura no início do cisalhamento x convenção do recalque:
+                      altura gravada (mm)  H0 - (a)  H0 - (b)          bate com  efeito em gama (%)
+ensaio                                                                                             
+CP 01 - GC 85                      16.170    16.331    16.170               (b)               0.998
+CP 01 - GC 85% - REV               15.630    15.789    15.632               (b)               1.018
+CP 01 - GC 95                      16.663    16.707    16.664               (b)               0.267
+CP 02 - GC 85%                     15.281    15.460    15.279               (b)               1.176
+CP 02 - GC 95%                     16.901    16.901    16.830               (a)              -0.000
+CP 05 - GC 85%                     15.022    15.129    14.303           nenhuma               0.714
+CP 05 - GC 85% - REV               15.673    15.673    15.373               (a)               0.000
+CP 05 - GC 95%                     16.478    16.773    16.478               (b)               1.792
+CP 05 - GC 95% - REV               17.002    17.002    17.002  (a) e (b) iguais               0.000
+CP 06 - GC 85%                     15.625    15.701    15.626               (b)               0.482
+CP 06 - GC 95%                     16.245    15.892    15.735           nenhuma              -2.174
+
+   Contagem: {'(b)': 6, '(a)': 2, 'nenhuma': 2, '(a) e (b) iguais': 1}
+   Maior efeito estimado em gama: 2.2%
+
+Interpretação: a altura gravada pelo laboratório não segue uma única convenção ({'(b)': 6, '(a)': 2, 'nenhuma': 2, '(a) e (b) iguais': 1}); o efeito estimado em gama é de até 2.2% e nada foi alterado.
+Base da análise (9 ensaios): N pelo critério ru >= 0,95, CSR, GC (%), e_c, Dr e logaritmos:
+
+                           N    CSR  GC (%)  e_c (a)  Dr (%)   ln N  ln CSR
+ensaio                                                                     
+CP 01 - GC 85         118.53  0.105  85.065    0.952  42.882  4.775  -2.255
+CP 01 - GC 85% - REV  114.53  0.101  85.064    0.887  54.095  4.741  -2.288
+CP 01 - GC 95         117.03  0.102  95.089    0.787  71.534  4.762  -2.282
+CP 02 - GC 85%         11.03  0.156  85.109    0.847  61.060  2.401  -1.856
+CP 02 - GC 95%         12.03  0.153  95.068    0.808  67.885  2.487  -1.880
+CP 05 - GC 85%         39.55  0.131  85.013    0.810  67.558  3.678  -2.030
+CP 05 - GC 85% - REV   27.05  0.129  85.133    0.874  56.427  3.298  -2.050
+CP 05 - GC 95%         28.51  0.132  94.953    0.796  69.871  3.350  -2.026
+CP 05 - GC 95% - REV   44.53  0.124  95.137    0.819  65.923  3.796  -2.086
+
+Correlações simples (9 ensaios):
+
+   y       x  Pearson  Spearman  Kendall
+   N     CSR   -0.939    -0.883   -0.722
+   N  GC (%)   -0.133    -0.067    0.000
+   N e_c (a)    0.432     0.183    0.167
+ln N     CSR   -0.988    -0.883   -0.722
+ln N  GC (%)   -0.103    -0.067    0.000
+ln N e_c (a)    0.361     0.183    0.167
+
+Interpretação: ln N tem forte correlação com o CSR (Pearson -0.99; Spearman -0.88; Kendall -0.72). Com GC e e_c, a maior correlação em módulo é 0.43.
+
+Correlações entre as variáveis explicativas (para ver sobreposição):
+     y       x  Pearson  Spearman  Kendall
+   CSR  GC (%)    0.082     0.050    0.056
+   CSR e_c (a)   -0.363    -0.283   -0.222
+GC (%) e_c (a)   -0.700    -0.550   -0.389
+
+Interpretação: o GC e o e_c se sobrepõem em parte (Pearson -0.70); o CSR é independente do GC (Pearson 0.08), como esperado pelo desenho dos ensaios. O sinal de e_c com ln N (Pearson +0.36) é positivo (amostra mais fofa aguentando mais ciclos), contrário ao esperado, mas pequeno e confundido pelo CSR. O Dr (%) é uma função linear decrescente do e_c: tem o mesmo |r|, com o sinal trocado.
+Regressão ln CSR = ln a - b·ln N (CSR = a·N^(-b)), 9 ensaios (sem os CP 06), LinearRegression:
+
+                                  a       b      R2  SSE (em ln CSR)    n  N mínimo  CSR(15) lei de potência
+ru >= 0,95 (principal)       0.2366  0.1737  0.9761           0.0050  9.0   11.0298                   0.1478
+gDA >= 7,5% (sensibilidade)  0.2028  0.1407  0.9693           0.0065  9.0    5.7698                   0.1386
+CSR(15) lei de potência: ru - gDA = +0.009 (+6.7%)
+
+Interpretação: pela lei de potência, CSR(15) = 0.148 no critério ru e 0.139 no gDA. O menor N usado no ajuste é 11.0; N = 15 está dentro da faixa medida. O expoente b = 0.174 significa que dobrar N reduz o CSR em 11%.
+
+Ajuste: ln N = -8.011 + -5.620 * ln CSR   (R2 = 0.976, SSE = 0.1631, n = 9)
+                      GC (%)  e_c (a)    CSR       N   ln N  ln N previsto  resíduo  fator exp(resíduo)
+ensaio                                                                                                 
+CP 02 - GC 85%        85.109    0.847  0.156   11.03  2.401          2.421   -0.021               0.979
+CP 02 - GC 95%        95.068    0.808  0.153   12.03  2.487          2.553   -0.065               0.937
+CP 05 - GC 85% - REV  85.133    0.874  0.129   27.05  3.298          3.510   -0.212               0.809
+CP 05 - GC 95%        94.953    0.796  0.132   28.51  3.350          3.375   -0.025               0.976
+CP 05 - GC 85%        85.013    0.810  0.131   39.55  3.678          3.397    0.280               1.323
+CP 05 - GC 95% - REV  95.137    0.819  0.124   44.53  3.796          3.714    0.082               1.086
+CP 01 - GC 85% - REV  85.064    0.887  0.101  114.53  4.741          4.848   -0.107               0.899
+CP 01 - GC 95         95.089    0.787  0.102  117.03  4.762          4.812   -0.049               0.952
+CP 01 - GC 85         85.065    0.952  0.105  118.53  4.775          4.659    0.117               1.124
+
+Interpretação: o ajuste explica 97.6% da variação de ln N; o N observado fica entre -19% e +32% do N previsto pela curva.
+
+Correlação do RESÍDUO com GC e e_c:
+
+      y       x  Pearson  Spearman  Kendall
+resíduo  GC (%)   -0.099    -0.217   -0.167
+resíduo e_c (a)   -0.061     0.000    0.000
+
+Interpretação: as correlações do resíduo com GC e com e_c são pequenas (maior |r| = 0.22).
+Conclusão: efeito da densidade NÃO DETECTADO com 9 ensaios; isso NÃO significa que a densidade não importa (com tão poucos ensaios, só efeitos grandes apareceriam).
+Consequência: GC 85/95 e REV são tratados como réplicas do mesmo nível de CSR na Seção 19 (hipótese de trabalho, não prova).
+
+ru >= 0,95 (principal)
+       n  N (média geom.)  CSR (média geom.)
+nível                                       
+CP 02  2           11.519              0.154
+CP 05  4           34.138              0.129
+CP 01  3          116.685              0.103
+  Pares de pontos fora da ordem esperada (entre os 9): 3
+  N = 15 dentro do intervalo das médias (11.5 a 116.7)? sim
+
+gDA >= 7,5% (sensibilidade)
+       n  N (média geom.)  CSR (média geom.)
+nível                                       
+CP 02  2            6.250              0.154
+CP 05  4           28.974              0.129
+CP 01  3          111.235              0.103
+  Pares de pontos fora da ordem esperada (entre os 9): 3
+  N = 15 dentro do intervalo das médias (6.2 a 111.2)? sim
+
+CSR(15) pela spline cúbica e pela lei de potência:
+                             CSR(15) spline cúbica  CSR(15) lei de potência  spline - potência  diferença (%)
+ru >= 0,95 (principal)                      0.1481                   0.1478             0.0002         0.1536
+gDA >= 7,5% (sensibilidade)                 0.1407                   0.1386             0.0022         1.5526
+
+Interpretação: o CSR(15) pela spline cúbica é 0.148 (critério ru) e 0.141 (gDA); a spline e a lei de potência diferem em no máximo 1.6%.
+
+Diferença entre critérios (spline): ru - gDA = +0.0073 (+5.2%)
+
+Sensibilidade: CSR(15) pela spline sem os 3 ensaios REV (6 ensaios, mesmos 3 níveis de CSR):
+  ru >= 0,95 (principal): 0.1490 (com REV: 0.1481; diferença +0.64%)
+  gDA >= 7,5% (sensibilidade): 0.1412 (com REV: 0.1407; diferença +0.37%)
+Interpretação: excluir os REV muda o CSR(15) em até 0.6%, contra 5.2% do efeito da escolha do critério: a decisão de incluir os REV é pouco relevante para o resultado.
+Dataset de ML: 510 linhas (ciclos) x 8 colunas, de 9 ensaios.
+
+                      ciclos   N_max  ru_min  ru_max  % das linhas
+ensaio                                                            
+CP 02 - GC 85%            11   11.03   0.297   0.957         2.157
+CP 02 - GC 95%            12   12.03   0.310   0.958         2.353
+CP 05 - GC 85% - REV      27   27.05   0.202   0.954         5.294
+CP 05 - GC 95%            28   28.51   0.292   0.960         5.490
+CP 05 - GC 85%            39   39.55   0.209   0.955         7.647
+CP 05 - GC 95% - REV      44   44.53   0.189   0.951         8.627
+CP 01 - GC 85% - REV     114  114.53   0.151   0.955        22.353
+CP 01 - GC 95            117  117.03   0.159   0.957        22.941
+CP 01 - GC 85            118  118.53   0.190   0.956        23.137
+
+Valores ausentes no dataset: 0
+
+Estatísticas das colunas numéricas:
+
+             N      CSR   GC (%)  e_c (a)       ru     ln N   ln CSR
+count  510.000  510.000  510.000  510.000  510.000  510.000  510.000
+mean    46.028    0.112   89.012    0.859    0.546    3.423   -2.196
+std     34.526    0.015    4.898    0.063    0.175    1.038    0.123
+min      1.730    0.101   85.013    0.787    0.151    0.548   -2.288
+25%     15.925    0.102   85.064    0.796    0.422    2.768   -2.282
+50%     36.550    0.105   85.065    0.874    0.538    3.599   -2.255
+75%     74.565    0.124   95.089    0.887    0.652    4.312   -2.086
+max    118.530    0.156   95.137    0.952    0.960    4.775   -1.856
+
+Correlação de cada variável com o ru (Pearson, Spearman, Kendall):
+
+         Pearson  Spearman  Kendall
+N          0.657     0.709    0.609
+ln N       0.664     0.709    0.609
+CSR        0.092     0.042    0.030
+ln CSR     0.088     0.042    0.030
+GC (%)    -0.006    -0.035   -0.025
+e_c (a)   -0.007     0.009    0.006
+
+Interpretação: o ru se correlaciona com o ciclo (N e ln N), e muito pouco com CSR, GC e e_c (maior |r| = 0.09): eles variam de ensaio para ensaio, não de ciclo para ciclo. Os 3 ensaios mais longos (mais de 100 ciclos) têm 68% das linhas; os mais curtos, 11 a 12 linhas cada.
+
+ru de cada ensaio em frações fixas de N_rup (interpolado; 'ensaios' = quantos ensaios cobrem essa fração):
+
+                           ensaios  ru médio  ru mínimo  ru máximo  desvio entre ensaios
+x = N/N_rup                                                                             
+N_rup observado, x = 0.1         7     0.302      0.243      0.384                 0.047
+N_rup observado, x = 0.25        9     0.402      0.365      0.462                 0.033
+N_rup observado, x = 0.5         9     0.529      0.489      0.575                 0.027
+N_rup observado, x = 0.75        9     0.667      0.612      0.750                 0.047
+N_rup observado, x = 0.9         9     0.809      0.736      0.914                 0.072
+N_rup observado, x = 1           9     0.956      0.951      0.960                 0.003
+N_rup estimado, x = 0.1          7     0.302      0.256      0.386                 0.046
+N_rup estimado, x = 0.25         9     0.403      0.358      0.465                 0.036
+N_rup estimado, x = 0.5          9     0.532      0.464      0.581                 0.042
+N_rup estimado, x = 0.75         9     0.688      0.555      0.841                 0.100
+N_rup estimado, x = 0.9          7     0.786      0.613      0.941                 0.137
+N_rup estimado, x = 1            3     0.720      0.661      0.773                 0.056
+
+Interpretação: com o N_rup observado, o desvio do ru entre os ensaios vai de 0.003 a 0.072 nas frações de N_rup testadas (ru médio de 0.30 a 0.96); com o N_rup estimado, de 0.036 a 0.137. Quanto menor o desvio, mais as curvas se sobrepõem.
+
+Concordância com a curva de Seed et al. (1976), alfa = 0.7 (não ajustado), N_rup observado:
+
+                       RMSE  erro médio (obs. - Seed)  linhas
+9 ensaios juntos      0.123                     0.101     510
+CP 01 - GC 85         0.136                     0.109     118
+CP 01 - GC 85% - REV  0.125                     0.106     114
+CP 01 - GC 95         0.117                     0.093     117
+CP 02 - GC 85%        0.109                     0.098      11
+CP 02 - GC 95%        0.133                     0.122      12
+CP 05 - GC 85%        0.112                     0.101      39
+CP 05 - GC 85% - REV  0.085                     0.072      27
+CP 05 - GC 95%        0.169                     0.156      28
+CP 05 - GC 95% - REV  0.088                     0.065      44
+
+Por faixa de N / N_rup (9 ensaios juntos):
+
+                    linhas  erro médio (obs. - Seed)   RMSE
+x = N/N_rup (obs.)                                         
+(0.0, 0.1]              40                     0.171  0.173
+(0.1, 0.25]             79                     0.179  0.181
+(0.25, 0.5]            127                     0.144  0.147
+(0.5, 0.75]            129                     0.078  0.084
+(0.75, 0.9]             78                     0.024  0.049
+(0.9, 1.0]              57                     0.002  0.039
+
+Interpretação: com alfa = 0.7 (sem ajuste), a curva de Seed et al. tem RMSE de 0.123 em relação ao ru observado dos 9 ensaios (por ensaio, de 0.085 a 0.169). A curva fica abaixo do observado, sobretudo até N / N_rup = 0,5; a diferença inicial é uma hipótese não testada (ru máximo do ciclo x poropressão acumulada da curva de Seed).
+Versões de entradas:
+ - A: ln N, ln CSR, e_c  -> colunas ['ln N', 'ln CSR', 'e_c (a)']
+ - B: ln N, ln CSR (sem densidade)  -> colunas ['ln N', 'ln CSR']
+ - C: N, CSR, e_c (comparação)  -> colunas ['N', 'CSR', 'e_c (a)']
+ - D: N / N_rup (híbrida)  -> colunas ['N/N_rup']
+
+Modelos e grades de hiperparâmetros (GridSearchCV, scoring = R2):
+
+ - Regressão linear: LinearRegression; grade: nenhuma (sem hiperparâmetros)
+ - Árvore: DecisionTreeRegressor; grade: [{'criterion': ['squared_error', 'absolute_error'], 'max_depth': [3, 5, 8, None], 'min_samples_split': [2, 4], 'min_samples_leaf': [1, 3, 5]}]
+ - SVR: SVR; grade: [{'C': [0.2, 0.5, 1, 10, 100], 'kernel': ['linear', 'sigmoid', 'rbf']}]
+ - MLP: MLPRegressor; grade: [{'hidden_layer_sizes': [(6,), (6, 10), (20,), (6, 6)], 'activation': ['logistic', 'tanh'], 'solver': ['lbfgs', 'adam']}, {'hidden_layer_sizes': [(6,), (6, 10), (20,), (6, 6)], 'activation': ['logistic', 'tanh'], 'solver': ['sgd'], 'learning_rate': ['constant', 'adaptive']}]
+
+Comparação (fora do resultado principal): SVR (grade ampliada); grade: [{'kernel': ['rbf'], 'C': [0.1, 1, 10, 100], 'gamma': [0.1, 1, 10]}, {'kernel': ['linear', 'sigmoid'], 'C': [0.1, 1, 10, 100]}]
+
+Interpretação: 4 versões de entradas, 1 saída (ru), 510 linhas e 4 modelos (mais o SVR de grade ampliada, só como comparação) prontos para as Seções 22 a 24.
+Treino: 357 linhas; teste: 153 linhas (sorteadas ao acaso).
+Ensaios no treino: 9; no teste: 9 (todos aparecem nos dois: vazamento).
+
+                   R2 val. cruzada R2 treino  R2 teste SSE treino SSE teste                                                                                   hiperparâmetros
+A Regressão linear             NaN  0.779331  0.776254   2.546198  0.912922                                                                                                {}
+  Árvore                  0.652602  0.996943  0.955726   0.035271  0.180645  {'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 4}
+  SVR                     0.705913  0.764779  0.758985   2.714106  0.983381                                                                      {'C': 1, 'kernel': 'linear'}
+  MLP                     0.731923  0.840793   0.82405   1.837018  0.717905                           {'activation': 'tanh', 'hidden_layer_sizes': (6, 10), 'solver': 'adam'}
+B Regressão linear             NaN   0.77933  0.776221     2.5462  0.913058                                                                                                {}
+  Árvore                  0.703374       1.0  0.962013        0.0  0.154996  {'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}
+  SVR                     0.737995  0.763432  0.757719   2.729639  0.988548                                                                    {'C': 0.5, 'kernel': 'linear'}
+  MLP                     0.796317  0.943469  0.926744   0.652281  0.298897                         {'activation': 'logistic', 'hidden_layer_sizes': (6,), 'solver': 'lbfgs'}
+C Regressão linear             NaN  0.728431  0.728673   3.133501  1.107063                                                                                                {}
+  Árvore                  0.652602  0.996943  0.947137   0.035271  0.215692  {'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 4}
+  SVR                     0.638594  0.721867  0.726726   3.209244  1.115007                                                                    {'C': 0.2, 'kernel': 'linear'}
+  MLP                      0.66647  0.725907  0.729215   3.162629  1.104848                             {'activation': 'tanh', 'hidden_layer_sizes': (20,), 'solver': 'adam'}
+D Regressão linear             NaN  0.881768  0.845839   1.364222  0.629004                                                                                                {}
+  Árvore                  0.819944   0.91204   0.80982   1.014928  0.775969     {'criterion': 'squared_error', 'max_depth': 5, 'min_samples_leaf': 3, 'min_samples_split': 2}
+  SVR                     0.849112  0.878397  0.847512   1.403118  0.622179                                                                    {'C': 0.2, 'kernel': 'linear'}
+  MLP                     0.861594  0.883531  0.848227   1.343884  0.619261                           {'activation': 'tanh', 'hidden_layer_sizes': (6, 10), 'solver': 'adam'}
+
+Comparação: SVR com a grade ampliada (gamma e C escolhidos pelo GridSearchCV só no treino):
+
+                       R2 val. cruzada R2 treino  R2 teste SSE treino SSE teste                          hiperparâmetros
+A SVR (grade ampliada)        0.705913  0.764779  0.758985   2.714106  0.983381             {'C': 1, 'kernel': 'linear'}
+B SVR (grade ampliada)        0.783815  0.822535   0.81035   2.047681  0.773805  {'C': 1, 'gamma': 0.1, 'kernel': 'rbf'}
+C SVR (grade ampliada)         0.64817  0.718899  0.723744   3.243489  1.127172           {'C': 0.1, 'kernel': 'linear'}
+D SVR (grade ampliada)        0.849906  0.877541  0.847408   1.412997  0.622601           {'C': 0.1, 'kernel': 'linear'}
+
+Interpretação: no teste sorteado por linha, o R2 de teste vai de 0.727 a 0.962 nas quatro versões; o melhor é Árvore (versão B). Este teste é otimista (vazamento entre ciclos do mesmo ensaio).
+Treino: 329 linhas, ensaios ['CP 01 - GC 85', 'CP 01 - GC 95', 'CP 02 - GC 85%', 'CP 02 - GC 95%', 'CP 05 - GC 85% - REV', 'CP 05 - GC 95% - REV']
+Teste:  181 linhas, ensaios ['CP 01 - GC 85% - REV', 'CP 05 - GC 85%', 'CP 05 - GC 95%']
+
+                   R2 val. cruzada R2 treino  R2 teste SSE treino SSE teste                                                                                      hiperparâmetros
+A Regressão linear             NaN  0.777209  0.771491   2.203066  1.306321                                                                                                   {}
+  Árvore                   0.42151  0.989465  0.804474   0.104174  1.117767     {'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 3, 'min_samples_split': 2}
+  SVR                     0.244096  0.836009  0.793193   1.621626  1.182259                                                                          {'C': 0.2, 'kernel': 'rbf'}
+  MLP                     0.522899  0.766467  0.709888   2.309281  1.658489                                 {'activation': 'tanh', 'hidden_layer_sizes': (6,), 'solver': 'adam'}
+B Regressão linear             NaN  0.776684  0.773064   2.208255   1.29733                                                                                                   {}
+  Árvore                  0.440371       1.0  0.792466        0.0  1.186413    {'criterion': 'absolute_error', 'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2}
+  SVR                     0.702216  0.766188  0.761346   2.312046  1.364318                                                                        {'C': 10, 'kernel': 'linear'}
+  MLP                     0.760623  0.781183   0.77642   2.163767  1.278145                                 {'activation': 'tanh', 'hidden_layer_sizes': (6,), 'solver': 'adam'}
+C Regressão linear             NaN  0.730195  0.711851   2.667959  1.647269                                                                                                   {}
+  Árvore                   0.42151  0.989465  0.804474   0.104174  1.117767     {'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 3, 'min_samples_split': 2}
+  SVR                     0.154468   0.72466  0.688245   2.722698  1.782221                                                                       {'C': 0.5, 'kernel': 'linear'}
+  MLP                     0.632909  0.666235  0.617401   3.300428  2.187211  {'activation': 'tanh', 'hidden_layer_sizes': (6, 10), 'learning_rate': 'adaptive', 'solver': 'sgd'}
+D Regressão linear             NaN  0.897235   0.81948   1.016186  1.031983                                                                                                   {}
+  Árvore                   0.83309  0.922733  0.791373   0.764056  1.192666        {'criterion': 'squared_error', 'max_depth': 5, 'min_samples_leaf': 1, 'min_samples_split': 2}
+  SVR                     0.858161  0.887741  0.798234   1.110075  1.153443                                                                       {'C': 0.2, 'kernel': 'linear'}
+  MLP                     0.872562  0.892132  0.838116   1.066648  0.925446                              {'activation': 'tanh', 'hidden_layer_sizes': (6, 10), 'solver': 'adam'}
+
+Comparação: SVR com a grade ampliada (gamma e C escolhidos pelo GridSearchCV só nos ensaios de treino):
+
+                       R2 val. cruzada R2 treino  R2 teste SSE treino SSE teste                            hiperparâmetros
+A SVR (grade ampliada)        0.347132  0.664399  0.651817   3.318587  1.990465  {'C': 0.1, 'gamma': 0.1, 'kernel': 'rbf'}
+B SVR (grade ampliada)        0.714775  0.885145  0.856432   1.135741  0.820736   {'C': 10, 'gamma': 0.1, 'kernel': 'rbf'}
+C SVR (grade ampliada)        0.295374  0.654163  0.610439   3.419804  2.227011  {'C': 0.1, 'gamma': 0.1, 'kernel': 'rbf'}
+D SVR (grade ampliada)        0.866503  0.886689  0.798509   1.120477  1.151871             {'C': 0.1, 'kernel': 'linear'}
+
+Interpretação: no teste por ensaio, o R2 de teste vai de 0.617 a 0.838; o melhor é MLP (versão D).
+R2 do Esquema 3: geral (previsões dos 9 ensaios juntas) x média dos R2 de cada ensaio:
+
+                    R2 treino (média das rodadas)  R2 geral (previsões juntas)  média dos R2 por ensaio  SSE geral
+A Regressão linear                         0.7801                       0.7383                   0.6893     4.0895
+  Árvore                                   0.9915                       0.6827                   0.4910     4.9589
+  SVR                                      0.8512                       0.6542                   0.5789     5.4052
+  MLP                                      0.7698                       0.6607                   0.5900     5.3034
+B Regressão linear                         0.7795                       0.7559                   0.7012     3.8157
+  Árvore                                   1.0000                       0.6790                   0.5555     5.0166
+  SVR                                      0.7671                       0.7490                   0.6594     3.9228
+  MLP                                      0.7924                       0.7679                   0.6774     3.6269
+C Regressão linear                         0.7285                       0.6573                   0.4641     5.3553
+  Árvore                                   0.9915                       0.6827                   0.4910     4.9589
+  SVR                                      0.7232                       0.6665                   0.4640     5.2125
+  MLP                                      0.6928                       0.5705                   0.3830     6.7125
+D Regressão linear                         0.8750                       0.8315                   0.7962     2.6338
+  Árvore                                   0.9051                       0.8007                   0.7749     3.1151
+  SVR                                      0.8715                       0.8206                   0.7825     2.8046
+  MLP                                      0.8760                       0.8431                   0.8063     2.4516
+
+Comparação: SVR com a grade ampliada (hiperparâmetros do Esquema 2, escolhidos só nos ensaios de treino dele):
+
+                        R2 treino (média das rodadas)  R2 geral (previsões juntas)  média dos R2 por ensaio  SSE geral
+A SVR (grade ampliada)                         0.7125                       0.6504                   0.5191     5.4632
+B SVR (grade ampliada)                         0.8773                       0.8496                   0.7945     2.3503
+C SVR (grade ampliada)                         0.6802                       0.5900                   0.3841     6.4074
+D SVR (grade ampliada)                         0.8707                       0.8221                   0.7820     2.7808
+
+Hiperparâmetros escolhidos pelo GridSearchCV para o SVR de grade ampliada (esquemas 1, 2; o 3 usa os do 2):
+ - versão A: esq. 1 {'C': 1, 'kernel': 'linear'} | esq. 2 {'C': 0.1, 'gamma': 0.1, 'kernel': 'rbf'}
+ - versão B: esq. 1 {'C': 1, 'gamma': 0.1, 'kernel': 'rbf'} | esq. 2 {'C': 10, 'gamma': 0.1, 'kernel': 'rbf'}
+ - versão C: esq. 1 {'C': 0.1, 'kernel': 'linear'} | esq. 2 {'C': 0.1, 'gamma': 0.1, 'kernel': 'rbf'}
+ - versão D: esq. 1 {'C': 0.1, 'kernel': 'linear'} | esq. 2 {'C': 0.1, 'kernel': 'linear'}
+
+Versão A: ln N, ln CSR, e_c: R2 de cada ensaio deixado de fora
+                      Regressão linear  Árvore    SVR    MLP
+CP 02 - GC 85%                   0.614   0.915  0.519  0.312
+CP 02 - GC 95%                   0.565  -0.154  0.492  0.325
+CP 05 - GC 85% - REV             0.745   0.224  0.355  0.683
+CP 05 - GC 95%                   0.623  -0.033  0.219  0.663
+CP 05 - GC 85%                   0.668   0.150  0.727  0.609
+CP 05 - GC 95% - REV             0.675   0.526  0.855  0.612
+CP 01 - GC 85% - REV             0.809   0.963  0.902  0.674
+CP 01 - GC 95                    0.814   0.857  0.667  0.684
+CP 01 - GC 85                    0.692   0.971  0.474  0.747
+
+Versão A: ln N, ln CSR, e_c: SSE de cada ensaio deixado de fora (nº de linhas na 1ª coluna)
+                      linhas  Regressão linear  Árvore    SVR    MLP
+CP 02 - GC 85%            11             0.207   0.046  0.258  0.368
+CP 02 - GC 95%            12             0.246   0.651  0.286  0.381
+CP 05 - GC 85% - REV      27             0.279   0.848  0.706  0.347
+CP 05 - GC 95%            28             0.325   0.890  0.673  0.290
+CP 05 - GC 85%            39             0.467   1.194  0.383  0.549
+CP 05 - GC 95% - REV      44             0.451   0.657  0.202  0.539
+CP 01 - GC 85% - REV     114             0.638   0.123  0.328  1.087
+CP 01 - GC 95            117             0.607   0.466  1.083  1.028
+CP 01 - GC 85            118             0.872   0.083  1.486  0.714
+
+Versão B: ln N, ln CSR (sem densidade): R2 de cada ensaio deixado de fora
+                      Regressão linear  Árvore    SVR    MLP
+CP 02 - GC 85%                   0.617   0.981  0.497  0.436
+CP 02 - GC 95%                   0.564   0.980  0.388  0.395
+CP 05 - GC 85% - REV             0.747   0.558  0.682  0.750
+CP 05 - GC 95%                   0.625   0.023  0.439  0.570
+CP 05 - GC 85%                   0.674   0.100  0.746  0.722
+CP 05 - GC 95% - REV             0.682  -0.572  0.747  0.723
+CP 01 - GC 85% - REV             0.812   0.974  0.811  0.827
+CP 01 - GC 95                    0.816   0.973  0.819  0.843
+CP 01 - GC 85                    0.773   0.982  0.806  0.831
+
+Versão B: ln N, ln CSR (sem densidade): SSE de cada ensaio deixado de fora (nº de linhas na 1ª coluna)
+                      linhas  Regressão linear  Árvore    SVR    MLP
+CP 02 - GC 85%            11             0.205   0.010  0.269  0.302
+CP 02 - GC 95%            12             0.246   0.011  0.345  0.341
+CP 05 - GC 85% - REV      27             0.277   0.483  0.347  0.273
+CP 05 - GC 95%            28             0.323   0.842  0.484  0.371
+CP 05 - GC 85%            39             0.458   1.264  0.358  0.391
+CP 05 - GC 95% - REV      44             0.442   2.181  0.350  0.384
+CP 01 - GC 85% - REV     114             0.626   0.086  0.631  0.576
+CP 01 - GC 95            117             0.598   0.088  0.590  0.511
+CP 01 - GC 85            118             0.641   0.051  0.549  0.477
+
+Interpretação: com cada ensaio previsto sem ser visto no treino, o R2 geral vai de 0.571 a 0.843; o melhor é MLP (versão D). O R2 de cada ensaio, com a média do próprio ensaio como referência, é bem menor e varia muito mais.
+Melhor modelo do Esquema 3 (versões A e B): MLP, versão B: ln N, ln CSR (sem densidade) (R2 geral = 0.768).
+
+N em que o ru previsto atinge 0.95 (NaN = não atinge até N = 500), comparado com o N observado:
+
+                      N observado  N previsto  diferença (%)
+ensaio                                                      
+CP 02 - GC 85%              11.03      140.84        1176.87
+CP 02 - GC 95%              12.03      129.52         976.67
+CP 05 - GC 85% - REV        27.05      160.61         493.77
+CP 05 - GC 95%              28.51      151.92         432.88
+CP 05 - GC 85%              39.55      150.30         280.03
+CP 05 - GC 95% - REV        44.53      185.76         317.16
+CP 01 - GC 85% - REV       114.53         NaN            NaN
+CP 01 - GC 95              117.03         NaN            NaN
+CP 01 - GC 85              118.53      495.25         317.83
+
+Interpretação: o ciclo de ruptura previsto difere do observado em 280% a 1177% (mediana 433%); em 2 ensaio(s) o ru previsto não chega a 0.95 até N = 500.
+
+
+Versão D (N / N_rup): melhor modelo do Esquema 3 = MLP (R2 geral = 0.843).
+R2 de teste (Esq. 3) dos 4 modelos na versão D: Regressão linear 0.831; Árvore 0.801; SVR 0.821; MLP 0.843
+
+N de ruptura previsto pela versão D (NaN = ru previsto não chega a 0,95 até N = 500), comparado com o N observado e com a regressão da Seção 18:
+
+                      N observado  N_rup da regressão  N previsto (ML, D)  dif. regressão (%)  dif. ML D (%)
+ensaio                                                                                                      
+CP 02 - GC 85%              11.03               11.39               16.68                3.27          51.25
+CP 02 - GC 95%              12.03               13.22               19.16                9.91          59.28
+CP 05 - GC 85% - REV        27.05               34.39               49.17               27.14          81.78
+CP 05 - GC 95%              28.51               29.32               43.29                2.85          51.82
+CP 05 - GC 85%              39.55               28.71               36.65              -27.40          -7.32
+CP 05 - GC 95% - REV        44.53               40.59               60.34               -8.86          35.49
+CP 01 - GC 85% - REV       114.53              133.73              194.93               16.76          70.20
+CP 01 - GC 95              117.03              125.57              183.98                7.30          57.21
+CP 01 - GC 85              118.53              101.47              150.88              -14.39          27.30
+
+Interpretação: a regressão da Seção 18 estima o N de ruptura com erro de 3% a 27% (mediana 10%); o ML da versão D, de 7% a 82% (mediana 52%); em 0 ensaio(s) o ru previsto não chega a 0.95.
+Linhas de teste: esquema 1 = 153; esquema 2 = 181; esquema 3 = 510 (as 9 rodadas juntas). Versões: A: ln N, ln CSR, e_c; B: ln N, ln CSR (sem densidade); C: N, CSR, e_c (comparação); D: N / N_rup (híbrida)
+
+RESULTADO PRINCIPAL (grades da aula), com a linha de comparação do SVR de grade ampliada ao fim de cada versão:
+
+                            Esq. 1 (por linha)                    Esq. 2 (por ensaio)                    Esq. 3 (um ensaio de fora)                   
+                                     R2 treino R2 teste SSE teste           R2 treino R2 teste SSE teste                  R2 treino R2 teste SSE teste
+versão modelo                                                                                                                                         
+A      Regressão linear                  0.779    0.776     0.913               0.777    0.771     1.306                      0.780    0.738     4.089
+       Árvore                            0.997    0.956     0.181               0.989    0.804     1.118                      0.991    0.683     4.959
+       SVR                               0.765    0.759     0.983               0.836    0.793     1.182                      0.851    0.654     5.405
+       MLP                               0.841    0.824     0.718               0.766    0.710     1.658                      0.770    0.661     5.303
+       SVR (grade ampliada)              0.765    0.759     0.983               0.664    0.652     1.990                      0.712    0.650     5.463
+B      Regressão linear                  0.779    0.776     0.913               0.777    0.773     1.297                      0.780    0.756     3.816
+       Árvore                            1.000    0.962     0.155               1.000    0.792     1.186                      1.000    0.679     5.017
+       SVR                               0.763    0.758     0.989               0.766    0.761     1.364                      0.767    0.749     3.923
+       MLP                               0.943    0.927     0.299               0.781    0.776     1.278                      0.792    0.768     3.627
+       SVR (grade ampliada)              0.823    0.810     0.774               0.885    0.856     0.821                      0.877    0.850     2.350
+C      Regressão linear                  0.728    0.729     1.107               0.730    0.712     1.647                      0.729    0.657     5.355
+       Árvore                            0.997    0.947     0.216               0.989    0.804     1.118                      0.991    0.683     4.959
+       SVR                               0.722    0.727     1.115               0.725    0.688     1.782                      0.723    0.666     5.212
+       MLP                               0.726    0.729     1.105               0.666    0.617     2.187                      0.693    0.571     6.712
+       SVR (grade ampliada)              0.719    0.724     1.127               0.654    0.610     2.227                      0.680    0.590     6.407
+D      Regressão linear                  0.882    0.846     0.629               0.897    0.819     1.032                      0.875    0.831     2.634
+       Árvore                            0.912    0.810     0.776               0.923    0.791     1.193                      0.905    0.801     3.115
+       SVR                               0.878    0.848     0.622               0.888    0.798     1.153                      0.872    0.821     2.805
+       MLP                               0.884    0.848     0.619               0.892    0.838     0.925                      0.876    0.843     2.452
+       SVR (grade ampliada)              0.878    0.847     0.623               0.887    0.799     1.152                      0.871    0.822     2.781
+
+Efeito da densidade no R2 de teste (versão A - versão B; positivo = e_c ajuda):
+
+                  Esq. 1  Esq. 2  Esq. 3
+modelo                                  
+Regressão linear   0.000  -0.002  -0.018
+Árvore            -0.006   0.012   0.004
+SVR                0.001   0.032  -0.095
+MLP               -0.103  -0.067  -0.107
+
+Efeito da escala log no R2 de teste (versão A - versão C; positivo = ln ajuda):
+
+                  Esq. 1  Esq. 2  Esq. 3
+modelo                                  
+Regressão linear   0.048   0.060   0.081
+Árvore             0.009   0.000   0.000
+SVR                0.032   0.105  -0.012
+MLP                0.095   0.092   0.090
+
+Versão híbrida D (N / N_rup) menos versão B (ln N, ln CSR) no R2 de teste (positivo = D melhor):
+
+                  Esq. 1  Esq. 2  Esq. 3
+modelo                                  
+Regressão linear   0.070   0.046   0.076
+Árvore            -0.152  -0.001   0.122
+SVR                0.090   0.037   0.072
+MLP               -0.079   0.062   0.075
+
+Interpretação: com ensaios inéditos (esquema 3), o melhor é MLP (versão B, R2 = 0.768). Efeito da densidade no R2 de teste (A - B, mediana dos 4 modelos): -0.003 (esq. 1), +0.005 (esq. 2) e -0.056 (esq. 3). Efeito da escala log (A - C, mediana): +0.040 no esq. 3. Nas versões A e B, o teste sorteado por linha supera o esquema 3 em 0.01 a 0.28 de R2: efeito do vazamento de dados.
+CONCLUSÕES
+
+1) Tratamento e exploração dos dados (Seções 4 a 12)
+   11 valores ausentes preenchidos (poropressão inicial = 0), 1 altura corrigida (CP 02 - GC 95%) e nenhuma linha removida.
+   As linhas quase repetidas (16 a 17% das linhas) foram mantidas: removê-las muda o N de ruptura em no máximo 0.00 ciclo (Seção 14).
+   Os candidatos a outlier de deformação ficam no trecho final (96% nos 20% finais); como N e CSR usam só dados até a ruptura, não os afetam.
+
+2) CSR em 15 ciclos (intensidade de carregamento que leva a amostra à ruptura em 15 ciclos)
+   Critério ru >= 0,95 (principal): 0.148 (spline cúbica)
+   Critério gDA >= 7,5% (sensibilidade): 0.141 (spline cúbica)
+   Pela lei de potência (regressão linear em ln-ln; conferência por outro método, não totalmente independente), os valores são próximos: 0.148 (ru) e 0.139 (gDA); R2 = 0.976 e 0.969.
+   Sem os 3 REV, o CSR(15) muda +0.6% (ru) e +0.4% (gDA).
+
+3) Efeito da escolha do critério de ruptura
+   No CSR(15), o critério ru fica +0.0073 (+5.2%) acima do gDA: a escolha do critério pesa mais que a exclusão dos REV ou a troca do método de interpolação.
+
+4) Correlações
+   N depende fortemente do CSR (ln N x CSR: Pearson -0.99, Spearman -0.88, Kendall -0.72).
+   Efeito da densidade (GC e e_c): NÃO DETECTADO com 9 ensaios (maior |r| do resíduo = 0.22). Isso não significa que a densidade não importe.
+
+5) Machine Learning (prever o ru em cada ciclo; Seções 20 a 26)
+   Dataset: 510 linhas (um ponto por ciclo) de 9 ensaios; o ru se correlaciona com o ciclo (ln N: Pearson 0.66), muito pouco com CSR, GC e e_c.
+   Teste sorteado por linha (vazamento), R2 de teste: 0.73 a 0.96. Teste com ensaios inéditos (um de fora por vez): 0.57 a 0.84.
+   Versões A e B (ln N, ln CSR): melhor modelo com ensaios inéditos: MLP (versão B: ln N, ln CSR (sem densidade)), R2 = 0.77; o ciclo de ruptura previsto difere do observado em 280% a 1177% (mediana 433%).
+   Densidade (versão A - B), efeito (mediana dos modelos) no R2 de teste: -0.003 (esq. 1), +0.005 (esq. 2), -0.056 (esq. 3). Escala log (A - C) no esq. 3: +0.040.
+   Na versão D (x = N / N_rup), o ML reproduz a forma da curva de ru com R2 = 0.84 (MLP) em ensaios inéditos, mas prevê o ciclo de ruptura com erro mediano de +52% (de 7% a 82% em módulo), pior que a regressão ln-ln sozinha (mediana de 10%, de 3% a 27%).
+   Para o N de ruptura e o CSR(15), o método adequado continua sendo a regressão (Seções 18 e 19); o ML descreve a forma da curva de ru, mas não melhora a previsão do ciclo de ruptura.
+
+   Comparação das grades de hiperparâmetros (R2 de teste, esquema 3, ensaios inéditos):
+   Grade     Melhor versão B             Melhor versão D             
+   Da aula   0.77 (MLP)                  0.84 (MLP)                  
+   Ampliada  0.85 (SVR, com gamma)       0.82 (SVR)                  
+   Interpretação: com a grade da aula, a versão híbrida D foi a melhor. Com a grade ampliada, a versão B alcança desempenho semelhante (0.85 x 0.84), mas depende de um hiperparâmetro (gamma) não visto em aula. A versão D chega ao mesmo nível com uma única entrada de significado físico, diferença entre treino e teste parecida (0.03 contra 0.03) e erro muito menor na previsão do ciclo de ruptura (mediana de 52% contra 433% nas versões A e B). Ou seja, uma boa escolha das entradas (com base física) produziu ganho comparável ao de ampliar a busca de hiperparâmetros.
+
+6) Limitações
+   - Só 9 ensaios em 3 níveis de CSR (os CP 06 ficam fora do ajuste).
+   - Não há intervalo de confiança para o CSR(15): a incerteza aparece nas diferenças entre métodos, critérios e com x sem REV.
+   - A regressão em ln-ln foi ajustada com os 9 ensaios, sem separação treino/teste: R2 e SSE medem o ajuste, não a previsão em dados novos (a comparação treino x teste está na seção de Machine Learning).
+   - Machine Learning: só 9 ensaios; o teste sorteado por linha é otimista (vazamento entre ciclos do mesmo ensaio) e o teste por ensaio tem poucos ensaios e depende do sorteio.
+   - Machine Learning: os ensaios longos (cerca de 115 ciclos) têm muito mais linhas que os curtos (cerca de 10) e pesam mais no treino e nas métricas gerais.
+   - Machine Learning: o ru de cada ciclo é o máximo do ciclo, cortado na ruptura (o último ciclo pode ser parcial).
+   - Versão D: o N_rup vem da regressão ln N x ln CSR refeita só com os ensaios de treino de cada rodada (sem vazamento do ensaio de teste); dentro do GridSearchCV, porém, ele é estimado com todos os ensaios de treino, inclusive os da dobra de validação.
+   - A grade ampliada do SVR (com gamma) é só comparação; o resultado principal usa as grades da aula.
+   - A altura no início do cisalhamento gravada pelo laboratório não segue sempre a mesma convenção (efeito em gama de até 2.2%).
+   - Os ensaios repetidos (REV) foram incluídos nas médias (excluí-los muda o CSR(15) em até 0.6%); os dois REV do CP 05 usaram amostra de 5 cm de diâmetro (os demais, 7.15 cm), então não são réplicas exatas.
+   - Com 9 ensaios, a falta de correlação com a densidade significa 'não detectada', e não 'inexistente'.
